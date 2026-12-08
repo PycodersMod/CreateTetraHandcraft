@@ -2,7 +2,7 @@ name: Forge 1.20.1
 
 on:
   push:
-    branches: [main]
+    branches: ["codex/forge-1.20.1-completion"]
   pull_request:
   workflow_dispatch:
 

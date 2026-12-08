@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.Set;
 import java.util.Optional;
 
-/** Resolves two-head Hand Made behavior without silently preferring either Tetra head. */
+/** Resolves two-head Hand Made behavior with right-to-left fallback for competing heads. */
 public final class TetraUseModePolicy {
     public static final String PRESS_HAMMER = "press_hammer";
     public static final String MORTAR = "mortar";
@@ -20,7 +20,11 @@ public final class TetraUseModePolicy {
         if (left.size() > 1 || right.size() > 1) {
             return Optional.empty();
         }
-        left.addAll(right);
+        // This resolver is used only when no action-specific native Tetra path has already
+        // claimed the interaction. For remaining competing Hand Made behaviors, right wins.
+        if (!right.isEmpty()) {
+            return Optional.of(right.iterator().next());
+        }
         return left.size() == 1 ? Optional.of(left.iterator().next()) : Optional.empty();
     }
 

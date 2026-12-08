@@ -21,9 +21,9 @@ class TetraUseModePolicyTest {
     }
 
     @Test
-    void conflictingHeadModesDoNotSilentlyChooseLeftOrRight() {
-        assertTrue(TetraUseModePolicy.resolveUniqueMode(
-                List.of("press_hammer"), List.of("mortar")).isEmpty());
+    void conflictingHeadModesUseRightHeadAsFallback() {
+        assertEquals("mortar", TetraUseModePolicy.resolveUniqueMode(
+                List.of("press_hammer"), List.of("mortar")).orElseThrow());
     }
 
     @Test
@@ -33,9 +33,9 @@ class TetraUseModePolicyTest {
     }
 
     @Test
-    void differentEffectiveModesAcrossHeadsRemainUnresolved() {
-        assertTrue(TetraUseModePolicy.resolveUniqueMode(
-                List.of("mortar"), List.of("mortar", "crusher_mortar")).isEmpty());
+    void rightHeadCrusherMortarBeatsLeftHeadMortar() {
+        assertEquals("crusher_mortar", TetraUseModePolicy.resolveUniqueMode(
+                List.of("mortar"), List.of("mortar", "crusher_mortar")).orElseThrow());
     }
 
     @Test

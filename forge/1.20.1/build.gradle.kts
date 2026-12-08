@@ -31,7 +31,6 @@ repositories {
     maven("https://cursemaven.com")
     maven("https://repo.spongepowered.org/repository/maven-public/")
     maven("https://maven.createmod.net")
-    maven("https://maven.ithundxr.dev/mirror")
     maven("https://maven.blamejared.com")
 }
 

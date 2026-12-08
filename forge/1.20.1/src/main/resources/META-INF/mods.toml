@@ -45,3 +45,10 @@ mandatory=true
 versionRange="[0.5.0-beta]"
 ordering="AFTER"
 side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="jei"
+mandatory=false
+versionRange="[15.2.0,)"
+ordering="AFTER"
+side="CLIENT"

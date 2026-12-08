@@ -2,6 +2,7 @@ package com.pycoder.createtetrahandcraft;
 
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import com.pycoder.createtetrahandcraft.tetra.PressHammerBlockInteractionHandler;
 import com.pycoder.createtetrahandcraft.tetra.StirringStaffAttackWearHandler;
 import com.pycoder.createtetrahandcraft.tetra.StirringStaffBlockInteractionHandler;
@@ -15,12 +16,19 @@ public final class CreateTetraHandcraftMod {
     public static final String MOD_ID = "create_tetra_handcraft";
 
     public CreateTetraHandcraftMod() {
-        ModEffects.register(FMLJavaModLoadingContext.get().getModEventBus());
+        var modBus = FMLJavaModLoadingContext.get().getModEventBus();
+        ModEffects.register(modBus);
+        modBus.addListener(this::removeStandaloneToolsFromCreativeTabs);
         MinecraftForge.EVENT_BUS.register(new PressHammerBlockInteractionHandler());
         MinecraftForge.EVENT_BUS.register(new StirringStaffAttackWearHandler());
         MinecraftForge.EVENT_BUS.register(new StirringStaffBlockInteractionHandler());
         MinecraftForge.EVENT_BUS.register(new SweatWetnessHandler());
         MinecraftForge.EVENT_BUS.register(new StickySleepHandler());
         MinecraftForge.EVENT_BUS.register(new HandMadeStandaloneToolGate());
+    }
+
+    private void removeStandaloneToolsFromCreativeTabs(BuildCreativeModeTabContentsEvent event) {
+        event.getEntries().entrySet().removeIf(entry ->
+                HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(entry.getKey()));
     }
 }

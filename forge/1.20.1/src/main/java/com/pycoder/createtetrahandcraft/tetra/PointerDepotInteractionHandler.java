@@ -1,6 +1,6 @@
 package com.pycoder.createtetrahandcraft.tetra;
 
-import com.alben.createhandmade.item.PointerItem;
+import com.pycoder.createtetrahandcraft.mixin.PointerItemInvoker;
 import com.simibubi.create.content.logistics.depot.DepotBlockEntity;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -26,13 +26,13 @@ public final class PointerDepotInteractionHandler {
         InteractionHand materialHand = event.getHand() == InteractionHand.MAIN_HAND
                 ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND;
         ItemStack material = player.getItemInHand(materialHand);
-        Recipe<?> recipe = PointerItem.findRecipe(event.getLevel(), target, material);
-        if (!PointerItem.isApplicationRecipe(recipe)) return;
+        Recipe<?> recipe = PointerItemInvoker.createTetraHandcraft$findRecipe(event.getLevel(), target, material);
+        if (!PointerItemInvoker.createTetraHandcraft$isApplicationRecipe(recipe)) return;
 
         event.setCanceled(true);
         event.setCancellationResult(InteractionResult.SUCCESS);
         if (!event.getLevel().isClientSide) {
-            PointerItem.executeDepotProcess(player, event.getLevel(), event.getPos(),
+            PointerItemInvoker.createTetraHandcraft$executeDepotProcess(player, event.getLevel(), event.getPos(),
                     pointer, target, recipe, depot);
         }
     }

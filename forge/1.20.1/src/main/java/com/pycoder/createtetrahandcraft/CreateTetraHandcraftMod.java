@@ -28,7 +28,12 @@ public final class CreateTetraHandcraftMod {
     }
 
     private void removeStandaloneToolsFromCreativeTabs(BuildCreativeModeTabContentsEvent event) {
-        event.getEntries().keySet().removeIf(stack ->
-                HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(stack.getItem()));
+        java.util.List<net.minecraft.world.item.ItemStack> toRemove = new java.util.ArrayList<>();
+        event.getEntries().forEach(entry -> {
+            if (HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(entry.getKey())) {
+                toRemove.add(entry.getKey());
+            }
+        });
+        toRemove.forEach(event.getEntries()::remove);
     }
 }

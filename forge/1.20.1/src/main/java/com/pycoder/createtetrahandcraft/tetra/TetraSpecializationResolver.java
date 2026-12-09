@@ -19,6 +19,10 @@ public final class TetraSpecializationResolver {
     public static final String MORTAR_IMPROVEMENT = "create_tetra_handcraft:mortar";
     public static final String CRUSHER_MORTAR_IMPROVEMENT = "create_tetra_handcraft:crusher_mortar";
     public static final String STIRRING_STAFF_IMPROVEMENT = "create_tetra_handcraft:stirring_staff";
+    public static final String POINTER_IMPROVEMENT = "create_tetra_handcraft:pointer";
+    public static final String HAND_SAW_IMPROVEMENT = "create_tetra_handcraft:hand_saw";
+    public static final String BELLOWS_IMPROVEMENT = "create_tetra_handcraft:bellows";
+    public static final String INFUSION_GUN_IMPROVEMENT = "create_tetra_handcraft:infusion_gun";
 
     private TetraSpecializationResolver() {}
 
@@ -67,6 +71,18 @@ public final class TetraSpecializationResolver {
         }
         if (resolve(toolStack, slot, STIRRING_STAFF_IMPROVEMENT).isPresent()) {
             modes.add(TetraUseModePolicy.STIRRING_STAFF);
+        }
+        if (resolve(toolStack, slot, POINTER_IMPROVEMENT).isPresent()) {
+            modes.add(TetraUseModePolicy.POINTER);
+        }
+        if (resolve(toolStack, slot, HAND_SAW_IMPROVEMENT).isPresent()) {
+            modes.add(TetraUseModePolicy.HAND_SAW);
+        }
+        if (resolve(toolStack, slot, BELLOWS_IMPROVEMENT).isPresent()) {
+            modes.add(TetraUseModePolicy.BELLOWS);
+        }
+        if (resolve(toolStack, slot, INFUSION_GUN_IMPROVEMENT).isPresent()) {
+            modes.add(TetraUseModePolicy.INFUSION_GUN);
         }
         return modes;
     }

@@ -30,7 +30,7 @@ repositories {
     maven("https://maven.minecraftforge.net")
     maven("https://cursemaven.com")
     maven("https://repo.spongepowered.org/repository/maven-public/")
-    maven("https://maven.createmod.net")
+    maven("https://maven.createmod.net")\n    maven("https://maven.ithundxr.dev/mirror") {\n        content { excludeGroup("net.minecraft") }\n    }
     maven("https://maven.blamejared.com")
 }
 

@@ -48,7 +48,7 @@ class TetraSpecializationDataContractTest {
 
         JsonObject outcome = schematic.getAsJsonArray("outcomes").get(0).getAsJsonObject();
         JsonObject material = outcome.getAsJsonObject("material");
-        assertEquals(List.of("minecraft:oak_log"), stringList(material.getAsJsonArray("items")));
+        assertEquals(List.of("create:andesite_alloy"), stringList(material.getAsJsonArray("items")));
         assertEquals(1, material.get("count").getAsInt());
         assertEquals("minecraft:iron", outcome.getAsJsonObject("requiredTools").get("hammer_dig").getAsString());
         assertEquals(0, outcome.getAsJsonObject("improvements").get(IMPROVEMENT_KEY).getAsInt());

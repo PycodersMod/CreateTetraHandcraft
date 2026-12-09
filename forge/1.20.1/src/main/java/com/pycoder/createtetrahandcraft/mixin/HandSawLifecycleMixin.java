@@ -1,7 +1,6 @@
 package com.pycoder.createtetrahandcraft.mixin;
 
 import com.alben.createhandmade.registry.ModItems;
-import com.alben.createhandmade.item.HandSawItem;
 import com.pycoder.createtetrahandcraft.tetra.TetraSpecializationResolver;
 import com.pycoder.createtetrahandcraft.tetra.TetraUseModePolicy;
 import net.minecraft.world.InteractionHand;
@@ -12,20 +11,17 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.UseAnim;
-import net.minecraft.world.item.ToolAction;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraftforge.common.ToolAction;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-/**
- * Delegates the core Hand Made hand-saw lifecycle to a Tetra hand-saw specialization.
- * The native item implementation keeps the offhand item as the cutting input.
- */
+/** Delegates the native Hand Made hand-saw lifecycle to a Tetra hand-saw specialization. */
 @Mixin(Item.class)
 abstract class HandSawLifecycleMixin {
     @Inject(method = {"use", "m_7203_"}, at = @At("HEAD"), cancellable = true, remap = false)

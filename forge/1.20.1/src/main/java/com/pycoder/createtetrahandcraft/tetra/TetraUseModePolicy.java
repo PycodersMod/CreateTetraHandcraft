@@ -11,6 +11,10 @@ public final class TetraUseModePolicy {
     public static final String MORTAR = "mortar";
     public static final String CRUSHER_MORTAR = "crusher_mortar";
     public static final String STIRRING_STAFF = "stirring_staff";
+    public static final String POINTER = "pointer";
+    public static final String HAND_SAW = "hand_saw";
+    public static final String BELLOWS = "bellows";
+    public static final String INFUSION_GUN = "infusion_gun";
 
     private TetraUseModePolicy() {}
 

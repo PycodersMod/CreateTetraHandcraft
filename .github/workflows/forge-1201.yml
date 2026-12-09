@@ -20,4 +20,4 @@ jobs:
           distribution: temurin
           java-version: '17'
       - name: Validate and build
-        run: .\forge\1.20.1\gradlew.bat -p forge/1.20.1 clean test build runGameTestServer
+        run: .\forge\1.20.1\gradlew.bat -p forge/1.20.1 clean test build

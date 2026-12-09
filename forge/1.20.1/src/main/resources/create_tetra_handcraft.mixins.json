@@ -9,6 +9,7 @@
     "MortarLifecycleMixin",
     "CrusherMortarLifecycleMixin",
     "StirringStaffLifecycleMixin",
+    "HandSawLifecycleMixin",
     "BellowsLifecycleMixin",
     "InfusionGunLifecycleMixin",
     "PointerLifecycleMixin",

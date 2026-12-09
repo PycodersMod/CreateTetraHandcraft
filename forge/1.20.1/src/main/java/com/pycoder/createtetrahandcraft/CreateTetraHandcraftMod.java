@@ -8,6 +8,7 @@ import com.pycoder.createtetrahandcraft.tetra.StirringStaffAttackWearHandler;
 import com.pycoder.createtetrahandcraft.tetra.StirringStaffBlockInteractionHandler;
 import com.pycoder.createtetrahandcraft.tetra.SweatWetnessHandler;
 import com.pycoder.createtetrahandcraft.tetra.StickySleepHandler;
+import com.pycoder.createtetrahandcraft.tetra.PointerDepotInteractionHandler;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
 /** Minimal Forge entry point. Mod ID and Java package remain provisional pending U21. */
@@ -24,16 +25,12 @@ public final class CreateTetraHandcraftMod {
         MinecraftForge.EVENT_BUS.register(new StirringStaffBlockInteractionHandler());
         MinecraftForge.EVENT_BUS.register(new SweatWetnessHandler());
         MinecraftForge.EVENT_BUS.register(new StickySleepHandler());
+        MinecraftForge.EVENT_BUS.register(new PointerDepotInteractionHandler());
         MinecraftForge.EVENT_BUS.register(new HandMadeStandaloneToolGate());
     }
 
     private void removeStandaloneToolsFromCreativeTabs(BuildCreativeModeTabContentsEvent event) {
-        java.util.List<net.minecraft.world.item.ItemStack> toRemove = new java.util.ArrayList<>();
-        event.getEntries().forEach(entry -> {
-            if (HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(entry.getKey())) {
-                toRemove.add(entry.getKey());
-            }
-        });
-        toRemove.forEach(event.getEntries()::remove);
+        event.getEntries().entrySet().removeIf(entry ->
+                HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(entry.getKey()));
     }
 }

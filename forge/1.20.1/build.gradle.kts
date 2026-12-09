@@ -46,7 +46,7 @@ dependencies {
     compileOnly(fg.deobf("net.createmod.ponder:Ponder-Forge-1.20.1:1.0.91"))
     compileOnly(fg.deobf("com.tterrag.registrate:Registrate:MC1.20-1.3.3"))
     compileOnly("org.spongepowered:mixin:0.8.5")
-    compileOnly("mezz.jei:jei-1.20.1-forge:15.20.0.106:api")
+    compileOnly(fg.deobf("mezz.jei:jei-1.20.1-forge-api:15.20.0.106"))
     annotationProcessor("org.spongepowered:mixin:0.8.5:processor")
     testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
 }

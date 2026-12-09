@@ -11,6 +11,7 @@ import com.pycoder.createtetrahandcraft.tetra.StickySleepHandler;
 import com.pycoder.createtetrahandcraft.tetra.PointerDepotInteractionHandler;
 import com.pycoder.createtetrahandcraft.tetra.BellowsBlockInteractionHandler;
 import com.pycoder.createtetrahandcraft.tetra.InfusionGunBlockInteractionHandler;
+import com.pycoder.createtetrahandcraft.tetra.HandSawEventHandler;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
 import java.util.ArrayList;
@@ -34,6 +35,7 @@ public final class CreateTetraHandcraftMod {
         MinecraftForge.EVENT_BUS.register(new PointerDepotInteractionHandler());
         MinecraftForge.EVENT_BUS.register(new BellowsBlockInteractionHandler());
         MinecraftForge.EVENT_BUS.register(new InfusionGunBlockInteractionHandler());
+        MinecraftForge.EVENT_BUS.register(new HandSawEventHandler());
         MinecraftForge.EVENT_BUS.register(new HandMadeStandaloneToolGate());
     }
 

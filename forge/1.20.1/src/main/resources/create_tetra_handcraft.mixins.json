@@ -11,7 +11,8 @@
     "StirringStaffLifecycleMixin",
     "BellowsLifecycleMixin",
     "InfusionGunLifecycleMixin",
-    "PointerLifecycleMixin"
+    "PointerLifecycleMixin",
+    "PointerItemInvoker"
   ],
   "injectors": {
     "defaultRequire": 1

@@ -32,7 +32,7 @@ repositories {
     maven("https://repo.spongepowered.org/repository/maven-public/")
     maven("https://maven.createmod.net")
     maven("https://maven.ithundxr.dev/mirror") {
-        content { excludeGroup("net.minecraft") }
+        content { includeGroup("com.tterrag.registrate") }
     }
     maven("https://maven.blamejared.com")
 }

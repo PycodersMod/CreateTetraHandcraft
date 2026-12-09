@@ -28,7 +28,7 @@ public final class CreateTetraHandcraftMod {
     }
 
     private void removeStandaloneToolsFromCreativeTabs(BuildCreativeModeTabContentsEvent event) {
-        event.getEntries().entrySet().removeIf(entry ->
-                HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(entry.getKey()));
+        event.getEntries().keySet().removeIf(stack ->
+                HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(stack.getItem()));
     }
 }

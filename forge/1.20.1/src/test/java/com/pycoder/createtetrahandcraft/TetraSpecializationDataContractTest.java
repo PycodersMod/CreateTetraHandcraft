@@ -199,7 +199,7 @@ class TetraSpecializationDataContractTest {
     }
 
     @Test
-    void s05UsesNativeSingleSpearheadImprovementAndConsumesTemporaryOakLog() throws IOException {
+    void s05UsesNativeSingleSpearheadImprovementAndConsumesAndesiteAlloy() throws IOException {
         Path schematicPath = resource("data/tetra/schematics/create_tetra_handcraft/s05_pointer.json");
         Path improvementPath = resource(
                 "data/tetra/improvements/single/spearhead/create_tetra_handcraft/s05_pointer.json");

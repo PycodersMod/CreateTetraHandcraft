@@ -12,7 +12,8 @@
     "BellowsLifecycleMixin",
     "InfusionGunLifecycleMixin",
     "PointerLifecycleMixin",
-    "PointerItemInvoker"
+    "PointerItemInvoker",
+    "InfusionGunInvoker"
   ],
   "injectors": {
     "defaultRequire": 1

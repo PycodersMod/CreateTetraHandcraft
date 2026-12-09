@@ -27,6 +27,14 @@ class TetraUseModePolicyTest {
     }
 
     @Test
+    void newHandMadeHeadModesUseTheSameRightToLeftFallback() {
+        assertEquals(TetraUseModePolicy.BELLOWS, TetraUseModePolicy.resolveUniqueMode(
+                List.of(TetraUseModePolicy.POINTER), List.of(TetraUseModePolicy.BELLOWS)).orElseThrow());
+        assertEquals(TetraUseModePolicy.INFUSION_GUN, TetraUseModePolicy.resolveUniqueMode(
+                List.of(TetraUseModePolicy.HAND_SAW), List.of(TetraUseModePolicy.INFUSION_GUN)).orElseThrow());
+    }
+
+    @Test
     void crusherMortarUpgradeReplacesItsMortarPrerequisiteOnTheSameHead() {
         assertEquals("crusher_mortar", TetraUseModePolicy.resolveUniqueMode(
                 List.of("mortar", "crusher_mortar"), List.of()).orElseThrow());

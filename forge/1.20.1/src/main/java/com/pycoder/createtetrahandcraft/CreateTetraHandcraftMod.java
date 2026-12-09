@@ -11,6 +11,10 @@ import com.pycoder.createtetrahandcraft.tetra.StickySleepHandler;
 import com.pycoder.createtetrahandcraft.tetra.PointerDepotInteractionHandler;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
+import java.util.ArrayList;
+import java.util.List;
+import net.minecraft.world.item.ItemStack;
+
 /** Minimal Forge entry point. Mod ID and Java package remain provisional pending U21. */
 @Mod(CreateTetraHandcraftMod.MOD_ID)
 public final class CreateTetraHandcraftMod {
@@ -30,7 +34,13 @@ public final class CreateTetraHandcraftMod {
     }
 
     private void removeStandaloneToolsFromCreativeTabs(BuildCreativeModeTabContentsEvent event) {
-        event.getEntries().entrySet().removeIf(entry ->
-                HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(entry.getKey()));
+        var entries = event.getEntries();
+        List<ItemStack> hidden = new ArrayList<>();
+        for (var entry : entries) {
+            if (HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(entry.getKey())) {
+                hidden.add(entry.getKey());
+            }
+        }
+        hidden.forEach(entries::remove);
     }
 }

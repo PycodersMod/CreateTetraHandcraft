@@ -1,0 +1,32 @@
+{
+  "replace": true,
+  "materialSlotCount": 1,
+  "slots": [
+    "universal/socket"
+  ],
+  "displayType": "minor",
+  "glyph": {
+    "textureX": 80,
+    "textureY": 112
+  },
+  "outcomes": [
+    {
+      "materials": [
+        "tetra:socket/"
+      ],
+      "moduleKey": "universal/socket",
+      "moduleVariant": "cth_socket/",
+      "experienceFactor": 1
+    },
+    {
+      "material": {
+        "items": [
+          "create:precision_mechanism"
+        ],
+        "count": 1
+      },
+      "moduleKey": "universal/socket",
+      "moduleVariant": "cth_precision"
+    }
+  ]
+}

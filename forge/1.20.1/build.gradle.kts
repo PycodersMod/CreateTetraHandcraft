@@ -131,5 +131,6 @@ tasks.named<Copy>("processResources") {
 }
 
 tasks.jar {
+    from(files("../../LICENSE", "../../THIRD_PARTY_NOTICES.md")) { into("META-INF") }
     manifest.attributes["MixinConfigs"] = "create_tetra_handcraft.mixins.json"
 }

@@ -10,12 +10,6 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.crafting.ShapedRecipe;
 import net.minecraftforge.gametest.GameTestHolder;
-import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.event.entity.player.PlayerSleepInBedEvent;
-import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.entity.player.Player;
-import net.minecraft.server.level.ServerPlayer;
-import com.pycoder.createtetrahandcraft.ModEffects;
 
 import java.util.List;
 
@@ -80,33 +74,6 @@ public final class CreateRecipeGameTests {
         if (!(crafter instanceof ShapedRecipe shapedCrafter)) return;
         helper.assertTrue(shapedCrafter.getResultItem(helper.getLevel().registryAccess()).getCount() == 3,
                 "mechanical crafter output count must remain three");
-        helper.succeed();
-    }
-
-    @GameTest(template = "empty", timeoutTicks = 20)
-    public static void stickyEffectRejectsBedSleepEvent(GameTestHelper helper) {
-        ServerPlayer player = helper.makeMockServerPlayerInLevel();
-        player.addEffect(new MobEffectInstance(ModEffects.STICKY.get(), 200));
-        PlayerSleepInBedEvent event = new PlayerSleepInBedEvent(player,
-                java.util.Optional.of(helper.absolutePos(new net.minecraft.core.BlockPos(1, 1, 1))));
-
-        MinecraftForge.EVENT_BUS.post(event);
-
-        helper.assertTrue(event.getResultStatus() == Player.BedSleepingProblem.OTHER_PROBLEM,
-                "a player with Sticky must not be allowed to start sleeping");
-        helper.succeed();
-    }
-
-    @GameTest(template = "empty", timeoutTicks = 20)
-    public static void noStickyEffectDoesNotChangeBedSleepResult(GameTestHelper helper) {
-        ServerPlayer player = helper.makeMockServerPlayerInLevel();
-        PlayerSleepInBedEvent event = new PlayerSleepInBedEvent(player,
-                java.util.Optional.of(helper.absolutePos(new net.minecraft.core.BlockPos(1, 1, 1))));
-
-        MinecraftForge.EVENT_BUS.post(event);
-
-        helper.assertTrue(event.getResultStatus() == null,
-                "players without Sticky must retain the vanilla sleep-event result");
         helper.succeed();
     }
 

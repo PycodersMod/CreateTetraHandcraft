@@ -1,0 +1,51 @@
+{
+  "replace": true,
+  "materialSlotCount": 1,
+  "slots": [
+    "universal/head_01",
+    "universal/head_02",
+    "universal/head_03",
+    "universal/head_04",
+    "universal/head_05",
+    "universal/head_06",
+    "universal/head_07",
+    "universal/head_08"
+  ],
+  "keySuffixes": [
+    "_01",
+    "_02",
+    "_03",
+    "_04",
+    "_05",
+    "_06",
+    "_07",
+    "_08"
+  ],
+  "displayType": "major",
+  "glyph": {
+    "textureX": 64,
+    "textureY": 0,
+    "textureLocation": "create_tetra_handcraft:textures/gui/cth_head_glyphs.png",
+    "tint": 16777215
+  },
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:create_tetra_handcraft/universal"
+  },
+  "outcomes": [
+    {
+      "materials": [
+        "tetra:wood/",
+        "tetra:stone/",
+        "tetra:metal/copper",
+        "tetra:metal/iron",
+        "tetra:metal/gold",
+        "tetra:gem/diamond",
+        "tetra:metal/netherite"
+      ],
+      "countFactor": 4,
+      "moduleKey": "universal/pointer",
+      "moduleVariant": "cth_pointer/"
+    }
+  ]
+}

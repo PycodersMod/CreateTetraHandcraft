@@ -17,4 +17,12 @@ public interface InfusionGunInvoker {
             Level level, BlockPos pos, Direction face, Player player, ItemStack gun) {
         throw new AssertionError();
     }
+    @Invoker(value="findFillingRecipe",remap=false)
+    static net.minecraft.world.item.crafting.Recipe<?> cth$find(Level level,ItemStack item,net.minecraftforge.fluids.FluidStack fluid) {
+        throw new AssertionError();
+    }
+    @Invoker(value="getRequiredFluidOf",remap=false)
+    static com.simibubi.create.foundation.fluid.FluidIngredient cth$fluid(net.minecraft.world.item.crafting.Recipe<?> recipe) {
+        throw new AssertionError();
+    }
 }

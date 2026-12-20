@@ -1,0 +1,118 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "universal/handle"
+  ],
+  "improvements": [
+    "tetra:universal/shared/",
+    "tetra:double/basic_handle/wrap"
+  ],
+  "variants": [
+    {
+      "key": "cth_handle/",
+      "materials": [
+        "tetra:wood/"
+      ],
+      "integrity": 18,
+      "durability": 7,
+      "extract": {
+        "glyph": {
+          "textureX": 16
+        },
+        "durability": 0.3,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_handle/",
+      "materials": [
+        "tetra:metal/copper"
+      ],
+      "integrity": 28,
+      "durability": 7,
+      "extract": {
+        "glyph": {
+          "textureX": 16
+        },
+        "durability": 0.3,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_handle/",
+      "materials": [
+        "tetra:metal/iron"
+      ],
+      "integrity": 32,
+      "durability": 7,
+      "extract": {
+        "glyph": {
+          "textureX": 16
+        },
+        "durability": 0.3,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_handle/",
+      "materials": [
+        "tetra:metal/gold"
+      ],
+      "integrity": 52,
+      "durability": 7,
+      "extract": {
+        "glyph": {
+          "textureX": 16
+        },
+        "durability": 0.3,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_handle/",
+      "materials": [
+        "tetra:metal/netherite"
+      ],
+      "integrity": 72,
+      "durability": 7,
+      "extract": {
+        "glyph": {
+          "textureX": 16
+        },
+        "durability": 0.3,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_handle/",
+      "materials": [
+        "tetra:bone/"
+      ],
+      "integrity": 18,
+      "durability": 7,
+      "extract": {
+        "glyph": {
+          "textureX": 16
+        },
+        "durability": 0.3,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_handle/",
+      "materials": [
+        "tetra:rod/"
+      ],
+      "integrity": 18,
+      "durability": 7,
+      "extract": {
+        "glyph": {
+          "textureX": 16
+        },
+        "durability": 0.3,
+        "magicCapacity": 1
+      }
+    }
+  ]
+}

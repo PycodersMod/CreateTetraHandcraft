@@ -1,0 +1,27 @@
+{
+  "replace": true,
+  "materialSlotCount": 1,
+  "slots": [
+    "universal/handle"
+  ],
+  "displayType": "major",
+  "glyph": {
+    "textureX": 16
+  },
+  "outcomes": [
+    {
+      "materials": [
+        "tetra:wood/",
+        "tetra:metal/copper",
+        "tetra:metal/iron",
+        "tetra:metal/gold",
+        "tetra:metal/netherite",
+        "tetra:bone/",
+        "tetra:rod/"
+      ],
+      "countFactor": 1,
+      "moduleKey": "universal/handle",
+      "moduleVariant": "cth_handle/"
+    }
+  ]
+}

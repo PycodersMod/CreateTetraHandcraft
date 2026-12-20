@@ -1,0 +1,30 @@
+{
+  "replace": true,
+  "type": "tetra:basic_module",
+  "slots": [
+    "universal/socket"
+  ],
+  "variants": [
+    {
+      "key": "cth_socket/",
+      "materials": [
+        "tetra:socket/"
+      ],
+      "extract": {
+        "durability": 1,
+        "integrity": -1,
+        "glyph": {
+          "textureX": 80,
+          "textureY": 112
+        }
+      }
+    },
+    {
+      "key": "cth_precision",
+      "glyph": {
+        "textureX": 80,
+        "textureY": 112
+      }
+    }
+  ]
+}

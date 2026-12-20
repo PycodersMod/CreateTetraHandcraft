@@ -1,16 +1,14 @@
 package com.pycoder.createtetrahandcraft.jei;
 
-import com.pycoder.createtetrahandcraft.HandMadeStandaloneToolPolicy;
+
 import mezz.jei.api.JeiPlugin;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.runtime.IJeiRuntime;
 import mezz.jei.api.constants.VanillaTypes;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.resources.ResourceLocation;
-import java.util.List;
 
-/** Hides the original Hand Made tools from JEI's ingredient list without touching recipes. */
+/** Keeps the native Hand Made materials and custom Tetra schematic scrolls searchable in JEI. */
 @JeiPlugin
 public final class HandMadeToolJeiPlugin implements IModPlugin {
     @Override
@@ -20,10 +18,7 @@ public final class HandMadeToolJeiPlugin implements IModPlugin {
 
     @Override
     public void onRuntimeAvailable(IJeiRuntime runtime) {
-        List<ItemStack> tools = BuiltInRegistries.ITEM.stream()
-                .filter(item -> HandMadeStandaloneToolPolicy.isDisabledStandaloneTool(BuiltInRegistries.ITEM.getKey(item)))
-                .map(ItemStack::new)
-                .toList();
-        runtime.getIngredientManager().removeIngredientsAtRuntime(VanillaTypes.ITEM_STACK, tools);
+        runtime.getIngredientManager().addIngredientsAtRuntime(
+                VanillaTypes.ITEM_STACK, com.pycoder.createtetrahandcraft.client.ToolCatalog.entries());
     }
 }

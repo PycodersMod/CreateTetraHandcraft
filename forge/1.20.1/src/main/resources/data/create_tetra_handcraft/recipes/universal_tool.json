@@ -1,0 +1,40 @@
+{
+  "type": "create_tetra_handcraft:fixed_ring",
+  "pattern": [
+    "HAB",
+    "GXC",
+    "FED"
+  ],
+  "key": {
+    "A": {
+      "item": "create_hand_made:press_hammer"
+    },
+    "B": {
+      "item": "create_hand_made:mortar"
+    },
+    "C": {
+      "item": "create_hand_made:crusher_mortar"
+    },
+    "D": {
+      "item": "create_hand_made:stirring_staff"
+    },
+    "E": {
+      "item": "create_hand_made:pointer"
+    },
+    "F": {
+      "item": "create_hand_made:hand_saw"
+    },
+    "G": {
+      "item": "create_hand_made:bellows"
+    },
+    "H": {
+      "item": "create_hand_made:infusion_gun"
+    },
+    "X": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "create_tetra_handcraft:universal_tool"
+  }
+}

@@ -1,8 +1,6 @@
 package com.pycoder.createtetrahandcraft.mixin;
 
 import com.alben.createhandmade.item.PointerItem;
-import com.simibubi.create.content.logistics.depot.DepotBlockEntity;
-import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Recipe;
@@ -23,9 +21,9 @@ public interface PointerItemInvoker {
         throw new AssertionError();
     }
 
-    @Invoker(value = "executeDepotProcess", remap = false)
-    static void createTetraHandcraft$executeDepotProcess(Player player, Level level, BlockPos pos,
-            ItemStack tool, ItemStack held, Recipe<?> recipe, DepotBlockEntity depot) {
+    @Invoker(value = "consumeTool", remap = false)
+    static void cth$consume(Player player, ItemStack held, Recipe<?> recipe) {
         throw new AssertionError();
     }
+
 }

@@ -1,0 +1,132 @@
+{
+  "replace": true,
+  "type": "tetra:multi_major_module",
+  "slots": [
+    "universal/head_02",
+    "universal/head_03",
+    "universal/head_04",
+    "universal/head_05",
+    "universal/head_06",
+    "universal/head_07",
+    "universal/head_08"
+  ],
+  "slotSuffixes": [
+    "_02",
+    "_03",
+    "_04",
+    "_05",
+    "_06",
+    "_07",
+    "_08"
+  ],
+  "improvements": [
+    "tetra:universal/shared/"
+  ],
+  "variants": [
+    {
+      "key": "cth_butt/",
+      "materials": [
+        "tetra:wood/"
+      ],
+      "integrity": -1,
+      "durability": -10,
+      "extract": {
+        "glyph": {
+          "textureX": 160
+        },
+        "durability": 0.5,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_butt/",
+      "materials": [
+        "tetra:stone/"
+      ],
+      "integrity": -1,
+      "durability": -10,
+      "extract": {
+        "glyph": {
+          "textureX": 160
+        },
+        "durability": 0.5,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_butt/",
+      "materials": [
+        "tetra:metal/copper"
+      ],
+      "integrity": -1,
+      "durability": -10,
+      "extract": {
+        "glyph": {
+          "textureX": 160
+        },
+        "durability": 0.5,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_butt/",
+      "materials": [
+        "tetra:metal/iron"
+      ],
+      "integrity": -1,
+      "durability": -10,
+      "extract": {
+        "glyph": {
+          "textureX": 160
+        },
+        "durability": 0.5,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_butt/",
+      "materials": [
+        "tetra:metal/gold"
+      ],
+      "integrity": -2,
+      "durability": -10,
+      "extract": {
+        "glyph": {
+          "textureX": 160
+        },
+        "durability": 0.5,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_butt/",
+      "materials": [
+        "tetra:gem/diamond"
+      ],
+      "integrity": -2,
+      "durability": -10,
+      "extract": {
+        "glyph": {
+          "textureX": 160
+        },
+        "durability": 0.5,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_butt/",
+      "materials": [
+        "tetra:metal/netherite"
+      ],
+      "integrity": -3,
+      "durability": -10,
+      "extract": {
+        "glyph": {
+          "textureX": 160
+        },
+        "durability": 0.5,
+        "magicCapacity": 1
+      }
+    }
+  ]
+}

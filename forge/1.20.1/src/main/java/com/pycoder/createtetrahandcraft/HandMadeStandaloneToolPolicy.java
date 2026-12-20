@@ -3,9 +3,9 @@ package com.pycoder.createtetrahandcraft;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
-
 import java.util.Objects;
 import java.util.Set;
+
 
 /** Identifies the eight original Create: Hand Made tools, without matching Tetra tool stacks. */
 public final class HandMadeStandaloneToolPolicy {

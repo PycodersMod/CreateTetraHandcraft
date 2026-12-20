@@ -1,0 +1,155 @@
+{
+  "replace": true,
+  "type": "tetra:multi_major_module",
+  "slots": [
+    "universal/head_01",
+    "universal/head_02",
+    "universal/head_03",
+    "universal/head_04",
+    "universal/head_05",
+    "universal/head_06",
+    "universal/head_07",
+    "universal/head_08"
+  ],
+  "slotSuffixes": [
+    "_01",
+    "_02",
+    "_03",
+    "_04",
+    "_05",
+    "_06",
+    "_07",
+    "_08"
+  ],
+  "improvements": [
+    "tetra:universal/shared/"
+  ],
+  "variants": [
+    {
+      "key": "cth_crusher_mortar/",
+      "aspects": { "block_breaker": 2, "breakable": 2 },
+      "materials": [
+        "tetra:wood/"
+      ],
+      "integrity": -1,
+      "durability": 0,
+      "extract": {
+        "glyph": {
+          "textureX": 32,
+          "textureY": 0,
+          "textureLocation": "create_tetra_handcraft:textures/gui/cth_head_glyphs.png"
+        },
+        "durability": 0.55,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_crusher_mortar/",
+      "aspects": { "block_breaker": 2, "breakable": 2 },
+      "materials": [
+        "tetra:stone/"
+      ],
+      "integrity": -1,
+      "durability": 0,
+      "extract": {
+        "glyph": {
+          "textureX": 32,
+          "textureY": 0,
+          "textureLocation": "create_tetra_handcraft:textures/gui/cth_head_glyphs.png"
+        },
+        "durability": 0.55,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_crusher_mortar/",
+      "aspects": { "block_breaker": 2, "breakable": 2 },
+      "materials": [
+        "tetra:metal/copper"
+      ],
+      "integrity": -2,
+      "durability": 0,
+      "extract": {
+        "glyph": {
+          "textureX": 32,
+          "textureY": 0,
+          "textureLocation": "create_tetra_handcraft:textures/gui/cth_head_glyphs.png"
+        },
+        "durability": 0.55,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_crusher_mortar/",
+      "aspects": { "block_breaker": 2, "breakable": 2 },
+      "materials": [
+        "tetra:metal/iron"
+      ],
+      "integrity": -2,
+      "durability": 0,
+      "extract": {
+        "glyph": {
+          "textureX": 32,
+          "textureY": 0,
+          "textureLocation": "create_tetra_handcraft:textures/gui/cth_head_glyphs.png"
+        },
+        "durability": 0.55,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_crusher_mortar/",
+      "aspects": { "block_breaker": 2, "breakable": 2 },
+      "materials": [
+        "tetra:metal/gold"
+      ],
+      "integrity": -3,
+      "durability": 0,
+      "extract": {
+        "glyph": {
+          "textureX": 32,
+          "textureY": 0,
+          "textureLocation": "create_tetra_handcraft:textures/gui/cth_head_glyphs.png"
+        },
+        "durability": 0.55,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_crusher_mortar/",
+      "aspects": { "block_breaker": 2, "breakable": 2 },
+      "materials": [
+        "tetra:gem/diamond"
+      ],
+      "integrity": -4,
+      "durability": 0,
+      "extract": {
+        "glyph": {
+          "textureX": 32,
+          "textureY": 0,
+          "textureLocation": "create_tetra_handcraft:textures/gui/cth_head_glyphs.png"
+        },
+        "durability": 0.55,
+        "magicCapacity": 1
+      }
+    },
+    {
+      "key": "cth_crusher_mortar/",
+      "aspects": { "block_breaker": 2, "breakable": 2 },
+      "materials": [
+        "tetra:metal/netherite"
+      ],
+      "integrity": -5,
+      "durability": 0,
+      "extract": {
+        "glyph": {
+          "textureX": 32,
+          "textureY": 0,
+          "textureLocation": "create_tetra_handcraft:textures/gui/cth_head_glyphs.png"
+        },
+        "durability": 0.55,
+        "magicCapacity": 1
+      }
+    }
+  ]
+}

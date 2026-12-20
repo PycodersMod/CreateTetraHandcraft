@@ -5,18 +5,20 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "create_tetra_handcraft.refmap.json",
   "mixins": [
-    "PressHammerLifecycleMixin",
-    "MortarLifecycleMixin",
-    "CrusherMortarLifecycleMixin",
-    "StirringStaffLifecycleMixin",
-    "HandSawLifecycleMixin",
-    "BellowsLifecycleMixin",
-    "InfusionGunLifecycleMixin",
-    "PointerLifecycleMixin",
+    "HandMadeStandaloneToolActionMixin",
+    "HandMadeStandaloneToolDurabilityMixin",
     "PointerItemInvoker",
+    "WorkbenchTankMixin",
+    "StirInvoker",
+    "PressInvoker",
     "InfusionGunInvoker"
   ],
   "injectors": {
     "defaultRequire": 1
-  }
+  },
+  "client": [
+    "ModuleLabelMixin", "WorkbenchLayoutMixin", "DetailLayerMixin", "HoloDetailMixin", "HoloGroupAccessor", "HoloToolMixin", "UniversalBarsMixin",
+    "StandaloneHudMixin",
+    "StandalonePointerMixin"
+  ]
 }

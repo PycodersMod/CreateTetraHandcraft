@@ -1,0 +1,48 @@
+[
+  {
+    "predicate": {
+      "items": [
+        "create_tetra_handcraft:universal_tool"
+      ]
+    },
+    "item": "create_tetra_handcraft:modular_universal_tool",
+    "modules": {
+      "universal/handle": [
+        "universal/handle",
+        "cth_handle/oak"
+      ],
+      "universal/head_01": [
+        "universal/press_hammer_01",
+        "cth_press_hammer/iron"
+      ],
+      "universal/head_02": [
+        "universal/mortar_02",
+        "cth_mortar/iron"
+      ],
+      "universal/head_03": [
+        "universal/crusher_mortar_03",
+        "cth_crusher_mortar/iron"
+      ],
+      "universal/head_04": [
+        "universal/stirring_staff_04",
+        "cth_stirring_staff/iron"
+      ],
+      "universal/head_05": [
+        "universal/pointer_05",
+        "cth_pointer/iron"
+      ],
+      "universal/head_06": [
+        "universal/hand_saw_06",
+        "cth_hand_saw/iron"
+      ],
+      "universal/head_07": [
+        "universal/bellows_07",
+        "cth_bellows/iron"
+      ],
+      "universal/head_08": [
+        "universal/infusion_gun_08",
+        "cth_infusion_gun/iron"
+      ]
+    }
+  }
+]

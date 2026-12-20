@@ -1,0 +1,167 @@
+{
+  "values": {
+    "intake_mb": 50,
+    "output_mb": 50,
+    "socket_diamond": 2,
+    "socket_pristine_diamond": 4,
+    "reference_speed": 6.5,
+    "head_hone": 0.05,
+    "handle_hone": 0.25,
+    "butt_hone": 0.05,
+    "durability_hone": 0.1,
+    "wrap_low": 0.1,
+    "wrap_medium": 0.2,
+    "wrap_high": 0.3,
+    "fluid_hone_mb": 1000,
+    "craft_hone": 1
+  },
+  "materials": {
+    "default": {
+      "tint": "tetra",
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "oak": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "spruce": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "dark_oak": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "acacia": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "birch": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "cherry": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "crimson": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "jungle": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "mangrove": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "warped": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "bone": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "bamboo": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "blaze_rod": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "end_rod": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "forged_beam": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "stick": {
+      "bonus": 0.1,
+      "base": 5,
+      "capacity": 500
+    },
+    "stone": {
+      "bonus": 0.18,
+      "base": 5,
+      "capacity": 625
+    },
+    "granite": {
+      "bonus": 0.18,
+      "base": 5,
+      "capacity": 625
+    },
+    "andesite": {
+      "bonus": 0.18,
+      "base": 5,
+      "capacity": 625
+    },
+    "diorite": {
+      "bonus": 0.18,
+      "base": 5,
+      "capacity": 625
+    },
+    "flint": {
+      "bonus": 0.18,
+      "base": 5,
+      "capacity": 625
+    },
+    "blackstone": {
+      "bonus": 0.18,
+      "base": 5,
+      "capacity": 625
+    },
+    "obsidian": {
+      "bonus": 0.18,
+      "base": 5,
+      "capacity": 625
+    },
+    "copper": {
+      "bonus": 0.25,
+      "base": 6,
+      "capacity": 750
+    },
+    "iron": {
+      "bonus": 0.3,
+      "base": 7,
+      "capacity": 1000
+    },
+    "gold": {
+      "bonus": 0.35,
+      "base": 7.5,
+      "capacity": 1250
+    },
+    "diamond": {
+      "bonus": 0.4,
+      "base": 7.5,
+      "capacity": 1500
+    },
+    "netherite": {
+      "bonus": 0.45,
+      "base": 8.5,
+      "capacity": 2000
+    }
+  },
+  "heads": {}
+}

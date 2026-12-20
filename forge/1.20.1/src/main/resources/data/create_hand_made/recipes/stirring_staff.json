@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  s",
+    "ns ",
+    "an "
+  ],
+  "key": {
+    "s": {
+      "item": "minecraft:stick"
+    },
+    "n": {
+      "item": "minecraft:iron_nugget"
+    },
+    "a": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "result": {
+    "item": "create_hand_made:stirring_staff"
+  }
+}

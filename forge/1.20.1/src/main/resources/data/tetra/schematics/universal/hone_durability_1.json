@@ -1,0 +1,50 @@
+{
+  "replace": true,
+  "slots": [
+    "universal/head_01",
+    "universal/head_02",
+    "universal/head_03",
+    "universal/head_04",
+    "universal/head_05",
+    "universal/head_06",
+    "universal/head_07",
+    "universal/head_08",
+    "universal/handle"
+  ],
+  "keySuffixes": [
+    "_01",
+    "_02",
+    "_03",
+    "_04",
+    "_05",
+    "_06",
+    "_07",
+    "_08",
+    "_handle"
+  ],
+  "materialSlotCount": 0,
+  "hone": true,
+  "rarity": "hone",
+  "displayType": "major",
+  "glyph": {
+    "textureX": 16,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:not",
+    "requirement": {
+      "type": "tetra:improvement",
+      "improvement": "cth_hone/durability"
+    }
+  },
+  "outcomes": [
+    {
+      "requiredTools": {
+        "hammer_dig": "minecraft:gold"
+      },
+      "improvements": {
+        "cth_hone/durability": 1
+      }
+    }
+  ]
+}

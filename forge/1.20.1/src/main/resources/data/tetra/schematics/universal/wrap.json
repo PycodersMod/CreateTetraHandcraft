@@ -1,0 +1,24 @@
+{
+  "replace": true,
+  "slots": [
+    "universal/handle"
+  ],
+  "materialSlotCount": 1,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 16
+  },
+  "outcomes": [
+    {
+      "materials": [
+        "tetra:fibre/",
+        "tetra:skin/",
+        "tetra:fabric/"
+      ],
+      "countFactor": 1.5,
+      "improvements": {
+        "basic_handle/wrap/": 0
+      }
+    }
+  ]
+}
